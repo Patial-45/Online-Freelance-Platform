@@ -16,7 +16,7 @@
     "@testing-library/react": "^14.0.0",
     "@testing-library/user-event": "^14.4.3",
     "@vitejs/plugin-react": "^6.1.1",
-    "axios": "^1.6.2",
+    "axios": "^1.23.0",
     "bcryptjs": "^2.4.3",
     "cookie-parser": "^1.4.7",
     "cors": "^2.8.5",
@@ -40,7 +40,7 @@
     "sass": "^1.63.4",
     "styled-components": "^5.3.11",
     "swiper": "^9.4.1",
-    "twilio": "^4.12.0",
+    "twilio": "^4.23.0",
     "vite": "^8.4.5",
     "web-vitals": "^3.3.2",
     "yup": "^1.2.0"
